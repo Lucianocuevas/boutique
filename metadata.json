@@ -1,0 +1,6 @@
+{
+  "name": "Boutique & Co. - POS y Gestión de Socios",
+  "description": "Sistema de punto de venta, inventario, cuentas corrientes de clientes y contabilidad separada por socios para locales de ropa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
